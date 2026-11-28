@@ -1,0 +1,55 @@
+sidecars/hmm/hmm_sidecar/classifier_package/serving.py
+  s_bc768dbfef2621::t_9fc75dcf9e8a07 7,175-176,223
+sidecars/hmm/hmm_sidecar/package_policy.py
+  s_bc768dbfef2621::t_32a739563d7911 6-7,19,23-25
+internal/policyclient/client.go
+  s_bc768dbfef2621::t_9fc75dcf9e8a07 115
+internal/policyclient/auth.go
+  s_bc768dbfef2621::t_b200f0c004b5ca 182,191
+  s_bc768dbfef2621::t_7fc108a9b9682a 192
+sidecars/hmm/hmm_sidecar/classifier_package/openai_compatible_embeddings.py
+  s_bc768dbfef2621::t_32a739563d7911 15,55,63,115,121-126,149,155-157,161-162
+internal/policyclient/atomic_classifier.go
+  s_bc768dbfef2621::t_b200f0c004b5ca 34
+sidecars/hmm/tests/test_api.py
+  s_bc768dbfef2621::t_b200f0c004b5ca 6,434,452-455,475-478,498,518-520
+  s_bc768dbfef2621::t_9fc75dcf9e8a07 508,533
+internal/policyclient/transport.go
+  s_bc768dbfef2621::t_9fc75dcf9e8a07 16-20,24-27
+  s_bc768dbfef2621::t_32a739563d7911 21-23
+  s_bc768dbfef2621::t_b200f0c004b5ca 1-15
+sidecars/hmm/tests/test_embedding_contract.py
+  s_bc768dbfef2621::t_b200f0c004b5ca 8,88-89,116-117,129-131
+sidecars/hmm/hmm_sidecar/api.py
+  s_bc768dbfef2621::t_32a739563d7911 106-112,115
+  s_bc768dbfef2621::t_d6c8d5cca42ef1 9,12,96,122,145-150,154,175
+sidecars/hmm/hmm_sidecar/embeddings.py
+  s_bc768dbfef2621::t_fe63307c5b8091 34-35,61-66,68,79-80,90-96,101,104,106
+internal/policyclient/pool_test.go
+  s_bc768dbfef2621::t_25f4a2c08dd357 1-14,18-24,29-31,37-40,77
+  s_bc768dbfef2621::t_d1c7141dbf02c1 41-52
+  s_bc768dbfef2621::t_4d4b39bdb1c49d 15-17,25-28,32-36
+  s_bc768dbfef2621::t_2b5b2512f04130 53-76
+sidecars/hmm/pyproject.toml
+  s_bc768dbfef2621::t_fe63307c5b8091 18
+internal/policyclient/task_domain.go
+  s_bc768dbfef2621::t_b200f0c004b5ca 34
+sidecars/hmm/uv.lock
+  s_bc768dbfef2621::t_2320656ae5d19b 483-504,533-546,1204,1225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "448343ae1bfa62a9aeab4bc25f814341714bd15b",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
