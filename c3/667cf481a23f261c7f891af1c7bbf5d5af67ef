@@ -1,0 +1,30 @@
+internal/proxy/telemetry.go
+  s_bc768dbfef2621::t_d85b684755d097 226-233,236-237,243-246,250-251,253-259,261,266-272,274-275,277,287,291,293,297-366,368-377,381-388,392,403,405-406
+  s_bc768dbfef2621::t_e4d6ce72ae2ac4 5,9-10
+  s_bc768dbfef2621::t_b1a29d29086627 11
+  s_bc768dbfef2621::t_6d47496590bee0 389
+  s_bc768dbfef2621::t_99815fb430d4ce 393-395
+  s_bc768dbfef2621::t_9b97cbbb161e4c 400-402
+  s_bc768dbfef2621::t_0b81ccd444d6c9 404
+  s_bc768dbfef2621::t_540a56e6876b95 407-409
+cmd/router/serve.go
+  s_bc768dbfef2621::t_26e6380557b9d1 38,49,51-53
+internal/proxy/attempt_sink_test.go
+  s_bc768dbfef2621::t_ef12ae3d351846 10,13,19-22,26-31,33-40,44-48,55-60,66-71,90,93,97-101,139-151,156-160,184-250,277-279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c3667cf481a23f261c7f891af1c7bbf5d5af67ef",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
