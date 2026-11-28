@@ -1,0 +1,31 @@
+internal/auth/usage_marks.go
+  s_bc768dbfef2621::t_cab7ac12ca08be 30-36
+  s_bc768dbfef2621::t_13e1a3aa68a8ad 13
+  s_bc768dbfef2621::t_5c813e29ffbcf8 1-3,5-8,10-12,14-29,37-42,60
+  s_bc768dbfef2621::t_70ea019a8829eb 4,9,43-59
+internal/auth/usage_marks_test.go
+  s_bc768dbfef2621::t_2db4ed7a734fd3 1-38
+internal/auth/onboarding_test.go
+  s_bc768dbfef2621::t_4501ca39427793 74
+internal/auth/session_token.go
+  s_bc768dbfef2621::t_5c813e29ffbcf8 221
+internal/auth/service.go
+  s_bc768dbfef2621::t_cab7ac12ca08be 1010
+  s_bc768dbfef2621::t_5c813e29ffbcf8 77-78,769,814,1011-1013,1017
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "24161d58e75dd3a5843d0f48bc8da37830745b32",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
