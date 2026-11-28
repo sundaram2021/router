@@ -1,0 +1,28 @@
+sidecars/hmm/hmm_sidecar/embeddings.py
+  s_bc768dbfef2621::t_e2f4e04204602d 18
+sidecars/hmm/tests/test_api.py
+  s_bc768dbfef2621::t_1ed882662672ff 550-552
+  s_bc768dbfef2621::t_fc545bcc5168b5 532-533,538
+sidecars/hmm/hmm_sidecar/api.py
+  s_bc768dbfef2621::t_bd29d11d170299 21
+  s_bc768dbfef2621::t_4b852e2218e2d3 109,176-179
+sidecars/hmm/hmm_sidecar/classifier_package/serving.py
+  s_bc768dbfef2621::t_47215a3c5fab98 15
+  s_bc768dbfef2621::t_9fe6bee54b0645 197-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0d571078e266a1d150a537b9e71f03732ed481cf",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
