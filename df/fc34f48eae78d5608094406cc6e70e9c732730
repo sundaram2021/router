@@ -1,0 +1,24 @@
+internal/server/middleware/billing_admission_test.go
+  s_bc768dbfef2621::t_a4cc307a3c43b1 48-59
+  s_bc768dbfef2621::t_9e99b2fd08ca90 40,60-63,67,96-98,103,143-144,167
+  s_bc768dbfef2621::t_640b597ee1626c 44-46,64-66,95,145-166
+internal/server/middleware/billing_admission.go
+  s_bc768dbfef2621::t_a87ed507067422 27-29
+  s_bc768dbfef2621::t_fce31c13a84c4f 30,33,35,41,44,51,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dffc34f48eae78d5608094406cc6e70e9c732730",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
