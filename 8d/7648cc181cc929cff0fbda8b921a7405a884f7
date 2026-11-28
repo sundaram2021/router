@@ -1,0 +1,52 @@
+internal/server/middleware/delegated_spend_cap.go
+  s_bc768dbfef2621::t_8be904f462426f 35
+internal/sqlc/billing_admission.sql.go
+  s_bc768dbfef2621::t_d0457d76424fe2 19,21,50,52,67,69
+  s_bc768dbfef2621::t_4324e7891ae158 1-18,20,22-49,51,53-66,68,70-108
+internal/server/middleware/billing_admission_test.go
+  s_bc768dbfef2621::t_16965d62cff64a 11,28,30,62-67,74,89,91
+  s_bc768dbfef2621::t_e632f9622f18d6 25,34-38,41-55,60-61,73,79-88,90,92-94,97-124
+  s_bc768dbfef2621::t_7e1584c2cc1aba 5,31,39-40,68-72,75-78,95-96
+  s_bc768dbfef2621::t_095dc350c7c5db 1-3,19,27,57-58,125
+  s_bc768dbfef2621::t_e012034d5fe3cb 24
+  s_bc768dbfef2621::t_cde98b942b6ee2 4,6-10,12-18,20-23,26,29,32-33,56,59
+db/queries/billing_admission.sql
+  s_bc768dbfef2621::t_8be904f462426f 6,8
+  s_bc768dbfef2621::t_5778d78dcb0b5b 1-5,7,9-24
+internal/billing/admission.go
+  s_bc768dbfef2621::t_e632f9622f18d6 6-8,12-17,21,25-33
+  s_bc768dbfef2621::t_8be904f462426f 1-5,9-11,18-20,22-24,34
+internal/postgres/billing_admission.go
+  s_bc768dbfef2621::t_8be904f462426f 1-3,10-11,26
+  s_bc768dbfef2621::t_e632f9622f18d6 4-9,12-25
+internal/server/middleware/org_monthly_spend_cap.go
+  s_bc768dbfef2621::t_8be904f462426f 46
+internal/billing/service.go
+  s_bc768dbfef2621::t_e632f9622f18d6 51
+internal/server/middleware/balance_check.go
+  s_bc768dbfef2621::t_8be904f462426f 56,63,130
+internal/server/middleware/billing_admission.go
+  s_bc768dbfef2621::t_43da1ffe5e8ac5 15,35
+  s_bc768dbfef2621::t_e632f9622f18d6 4-6,11-14,16-32,36-38,41-48,51-56,58-63,65-73
+  s_bc768dbfef2621::t_8be904f462426f 1-3,7-10,33-34,39-40,49-50,57,64
+cmd/router/main.go
+  s_bc768dbfef2621::t_43da1ffe5e8ac5 217
+internal/server/middleware/api_key_spend_cap.go
+  s_bc768dbfef2621::t_8be904f462426f 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d7648cc181cc929cff0fbda8b921a7405a884f7",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
