@@ -1,0 +1,24 @@
+internal/proxy/telemetry.go
+  s_bc768dbfef2621::t_0157a93ed68e3d 234,260,294-297,299,338,341
+  s_bc768dbfef2621::t_22f284ace757d6 224-233,235-238,255-259,261
+cmd/router/README.md
+  s_bc768dbfef2621::t_0157a93ed68e3d 62-63
+internal/proxy/attempt_sink_test.go
+  s_bc768dbfef2621::t_725a19e04381f9 188,191,226-228,238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "18eb9da1d1261f561265683311a9acfce8f7383d",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
