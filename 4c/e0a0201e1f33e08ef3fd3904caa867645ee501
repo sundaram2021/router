@@ -1,0 +1,48 @@
+internal/translate/estimate_cache.go
+  s_bc768dbfef2621::t_f6c24f66f666b1 5,9-14,17,19-30
+  s_bc768dbfef2621::t_98c82c8b8c03c1 1-4,6-8,15-16,18,31
+internal/translate/features.go
+  s_bc768dbfef2621::t_98c82c8b8c03c1 45,51,59
+  s_bc768dbfef2621::t_f6c24f66f666b1 44,50
+internal/translate/handover.go
+  s_bc768dbfef2621::t_98c82c8b8c03c1 85,122,175,228,272,297,557,647
+internal/translate/tool_result_coalesce.go
+  s_bc768dbfef2621::t_98c82c8b8c03c1 88,209
+internal/translate/client_compaction.go
+  s_bc768dbfef2621::t_98c82c8b8c03c1 19,46
+internal/translate/override_batch.go
+  s_bc768dbfef2621::t_f6c24f66f666b1 4-5,7,37-64,67-74,77-83,86-99
+  s_bc768dbfef2621::t_ce66d5f6dc355f 12,24,35-36
+  s_bc768dbfef2621::t_2dbfd9d750612d 1-3,6,8-11,65-66,75-76,84-85,100
+  s_bc768dbfef2621::t_0ad46e9cda343b 13-23,25-34
+internal/translate/envelope.go
+  s_bc768dbfef2621::t_f6c24f66f666b1 74,442-445,555
+  s_bc768dbfef2621::t_0ad46e9cda343b 449-451,453,456,496,499,525,528,553,556
+  s_bc768dbfef2621::t_98c82c8b8c03c1 1327
+  s_bc768dbfef2621::t_3af8518aa16b13 446-448,452,454-455,457,497-498,500,526-527,529,554,557
+internal/translate/command_replay.go
+  s_bc768dbfef2621::t_98c82c8b8c03c1 35
+internal/translate/envelope_work_test.go
+  s_bc768dbfef2621::t_4495890bc2a20c 1-3,9,42,46,71
+  s_bc768dbfef2621::t_431501ea463dfb 5-6,43-45,47-70
+  s_bc768dbfef2621::t_aaff7f05cb11db 4,7-8,10,27-28,41
+  s_bc768dbfef2621::t_73ec421eb4be3b 11-26,29-40
+internal/translate/force_model.go
+  s_bc768dbfef2621::t_98c82c8b8c03c1 44,193,198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4ce0a0201e1f33e08ef3fd3904caa867645ee501",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
