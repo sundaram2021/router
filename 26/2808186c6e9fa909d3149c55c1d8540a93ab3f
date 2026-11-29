@@ -1,0 +1,23 @@
+internal/auth/README.md
+  s_bc768dbfef2621::t_63f5a85d6df982 49-50
+internal/auth/verification_cache.go
+  s_bc768dbfef2621::t_63f5a85d6df982 67,130
+internal/auth/verification_flight_test.go
+  s_bc768dbfef2621::t_86f7b0aa9a4d9a 103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "262808186c6e9fa909d3149c55c1d8540a93ab3f",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
