@@ -1,0 +1,30 @@
+cmd/router/main.go
+  s_bc768dbfef2621::t_9bbb0a08f387a9 122
+cmd/router/db_pool.go
+  s_bc768dbfef2621::t_acf4544f54afd3 14
+cmd/router/README.md
+  s_bc768dbfef2621::t_b8239a26de55ff 31-35
+internal/postgres/telemetry_batch_test.go
+  s_bc768dbfef2621::t_45644e03ebe850 234,263
+  s_bc768dbfef2621::t_85b1c7292b23e3 287-298
+internal/postgres/telemetry_batch.go
+  s_bc768dbfef2621::t_9bbb0a08f387a9 208,214,220-223,229,232
+  s_bc768dbfef2621::t_45644e03ebe850 224-228,230-231
+  s_bc768dbfef2621::t_831b1d9c7cf82f 233-234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b834f5c81f70bc5db702ac7aa6c819be745d631a",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
