@@ -1,0 +1,22 @@
+internal/postgres/telemetry_batch_test.go
+  s_bc768dbfef2621::t_96b90b4bce9c1e 48,64,241-255
+  s_bc768dbfef2621::t_0be34849ae9714 256-257
+cmd/router/README.md
+  s_bc768dbfef2621::t_96b90b4bce9c1e 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "718c9e06b58b6aa6dc8a89d43945413f57778757",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
