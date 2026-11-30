@@ -1,0 +1,23 @@
+cmd/router/main.go
+  s_bc768dbfef2621::t_34d7c9bffcfa90 122
+cmd/router/db_pool.go
+  s_bc768dbfef2621::t_34d7c9bffcfa90 15,26
+docs/CONFIGURATION.md
+  s_bc768dbfef2621::t_34d7c9bffcfa90 573-577
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a7da34f368a5d091ea4c42d114e506aac2b6bf3",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
