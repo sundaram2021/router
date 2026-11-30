@@ -1,0 +1,44 @@
+internal/postgres/telemetry_batch.go
+  s_bc768dbfef2621::t_8acab30c81e36a 24-25
+  s_bc768dbfef2621::t_0a70017d199faf 113,117-120,123-125,133-142
+  s_bc768dbfef2621::t_c6a43f36aabf9c 167
+  s_bc768dbfef2621::t_9ec74c580a15ad 88
+  s_bc768dbfef2621::t_fee6e81c16c9f0 18,143-144,283-296
+  s_bc768dbfef2621::t_24d5b0966bb550 23,26-28
+  s_bc768dbfef2621::t_9b2dab3b1a1577 45-50,58,68,76-80
+  s_bc768dbfef2621::t_91ca40a5f239a2 32,69
+  s_bc768dbfef2621::t_8403153b965fff 200
+  s_bc768dbfef2621::t_8616b71df6e11d 226-230,233,235,238-239,241
+  s_bc768dbfef2621::t_a0ec7208a2f118 185-194,196-199,201-225,234,236-237,242-247,249-250,252-255,257-259,262-263
+  s_bc768dbfef2621::t_9536fd9aac40c9 145
+cmd/router/db_pool.go
+  s_bc768dbfef2621::t_a4b176908a8121 6,28-29,34
+internal/postgres/telemetry.go
+  s_bc768dbfef2621::t_fee6e81c16c9f0 220
+cmd/router/README.md
+  s_bc768dbfef2621::t_de76a1a6200047 26-28,32-33,75-77
+cmd/router/main.go
+  s_bc768dbfef2621::t_a4b176908a8121 182
+internal/postgres/telemetry_batch_test.go
+  s_bc768dbfef2621::t_8acab30c81e36a 167-169,177-179,185-199
+  s_bc768dbfef2621::t_8403153b965fff 19-22,25-43,47,52,89,121,123-125,145,172
+  s_bc768dbfef2621::t_2a1231713bf64a 10,170-171,173-176,180-184
+internal/postgres/inference_attempts.go
+  s_bc768dbfef2621::t_fee6e81c16c9f0 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "90f265ad0e495d890ada56cefe47ee56a44076d6",
+  "prompts": {},
+  "sessions": {
+    "s_bc768dbfef2621": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddf31a56effe04VD0g2l3UwG5U",
+        "model": "unknown"
+      },
+      "human_author": "Sundaram Kumar Jha <jhasundaram@outlook.com>"
+    }
+  }
+}
